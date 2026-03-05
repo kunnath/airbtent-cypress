@@ -1,0 +1,17 @@
+{
+  "name": "airbtent-cypress-tests",
+  "version": "1.0.0",
+  "description": "Cypress automation tests for AirBTent",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "docker:build": "docker build -t airbtent-cypress .",
+    "docker:run": "docker run --rm airbtent-cypress"
+  },
+  "devDependencies": {
+    "@types/cypress": "^0.1.6",
+    "@types/node": "^25.3.3",
+    "cypress": "^15.11.0",
+    "typescript": "^5.9.3"
+  }
+}
