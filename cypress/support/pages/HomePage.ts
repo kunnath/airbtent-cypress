@@ -4,7 +4,8 @@
 
 export class HomePage {
   // Base URL for local development
-  private readonly baseUrl = 'http://localhost:3000'
+   private readonly baseUrl = 'http://localhost:3000'
+  //private readonly baseUrl = 'https://airbtent.com'
 
   // Navigation elements
   get homeLink() {

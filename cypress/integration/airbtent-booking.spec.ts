@@ -13,8 +13,8 @@ describe('AirBTent - Booking Flow Tests', () => {
   // Booking details
   const searchLocation = 'Varkala'
   const guests = 2
-  const checkInDate = '06.03.2026'
-  const checkOutDate = '07.03.2026'
+  const checkInDate = '08.03.2026'
+  const checkOutDate = '10.03.2026'
   const cardholderName = 'Sreelesh'
 
   // Helper to login first
@@ -81,13 +81,13 @@ describe('AirBTent - Booking Flow Tests', () => {
       cy.log(`Guests set to: ${guests}`)
     })
 
-    it('TC-BK-003: Should set check-in date 06.03.2026', () => {
+    it('TC-BK-003: Should set check-in date 08.03.2026', () => {
       cy.get('body').then(($body) => {
         // Look for check-in date input
         const checkInInput = $body.find('input[placeholder*="check in"], input[placeholder*="check-in"], input[type="date"]')
         
         if (checkInInput.length > 0) {
-          cy.get('input[placeholder*="check in"], input[placeholder*="check-in"], input[type="date"]').first().clear().type('06-03-2026')
+          cy.get('input[placeholder*="check in"], input[placeholder*="check-in"], input[type="date"]').first().clear().type('08-03-2026')
           cy.wait(500)
         } else {
           // Try clicking date picker
@@ -99,13 +99,13 @@ describe('AirBTent - Booking Flow Tests', () => {
       cy.log(`Check-in date set to: ${checkInDate}`)
     })
 
-    it('TC-BK-004: Should set check-out date 07.03.2026', () => {
+    it('TC-BK-004: Should set check-out date 10.03.2026', () => {
       cy.get('body').then(($body) => {
         // Look for check-out date input
         const checkOutInput = $body.find('input[placeholder*="check out"], input[placeholder*="check-out"], input[type="date"]')
         
         if (checkOutInput.length > 0) {
-          cy.get('input[placeholder*="check out"], input[placeholder*="check-out"], input[type="date"]').last().clear().type('07-03-2026')
+          cy.get('input[placeholder*="check out"], input[placeholder*="check-out"], input[type="date"]').last().clear().type('10-03-2026')
           cy.wait(500)
         }
       })
@@ -131,13 +131,13 @@ describe('AirBTent - Booking Flow Tests', () => {
         // Check-in date
         const checkInInput = $body.find('input[placeholder*="check in"], input[type="date"]')
         if (checkInInput.length > 0) {
-          cy.get('input[placeholder*="check in"], input[type="date"]').first().clear().type('06-03-2026')
+          cy.get('input[placeholder*="check in"], input[type="date"]').first().clear().type('08-03-2026')
         }
         
         // Check-out date
         const checkOutInput = $body.find('input[placeholder*="check out"]')
         if (checkOutInput.length > 0) {
-          cy.get('input[placeholder*="check out"]').clear().type('07-03-2026')
+          cy.get('input[placeholder*="check out"]').clear().type('10-03-2026')
         }
         
         // Click search button
